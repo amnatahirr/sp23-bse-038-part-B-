@@ -26,8 +26,7 @@ Task 1 and Task 2 test files are kept in separate folders.
 ## Setup
 
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/amnatahirr/sp23-bse-038-part-B-
 npm install
 ```
 
